@@ -6,7 +6,7 @@ WORKDIR /app
 RUN pip install --no-cache-dir bottle requests beautifulsoup4
 
 # Skopiowanie aplikacji
-COPY app.py tr_quests_scraper.py ./
+COPY app.py tr_quests.py ./
 
 EXPOSE 18492
 
