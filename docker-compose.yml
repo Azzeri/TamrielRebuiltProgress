@@ -1,14 +1,10 @@
-version: '3.8'
-
 services:
   tr-quests:
     build: .
+    user: "${UID:-1000}:${GID:-1000}"
     container_name: tr-quests
     restart: unless-stopped
     ports:
-      - "18492:18492"
+      - "${PORT:-18492}:18492"
     volumes:
-      # Mapowanie pliku postępu na hosta
-      - ./progress.json:/app/progress.json
-      # (Opcjonalnie) Mapowanie wygenerowanego HTML, aby nie pobierać go ponownie przy przebudowie
-      - ./tr_quests.html:/app/tr_quests.html
+      - ./data:/app/data

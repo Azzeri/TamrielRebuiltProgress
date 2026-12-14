@@ -1,13 +1,12 @@
 FROM python:3.11-slim
 
 WORKDIR /app
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+COPY app.py store.py uesp.py ./
+COPY static ./static
+COPY legacy ./legacy
 
-# Instalacja zależności
-RUN pip install --no-cache-dir bottle requests beautifulsoup4
-
-# Skopiowanie aplikacji
-COPY app.py tr_quests.py ./
-
+ENV DATA_DIR=/app/data PYTHONUNBUFFERED=1
 EXPOSE 18492
-
 CMD ["python", "app.py"]
