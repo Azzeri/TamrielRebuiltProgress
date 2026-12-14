@@ -24,6 +24,11 @@ SOURCES = {
         "list_page": "Project_Tamriel:Cyrodiil/Quests",
         "prefix": "Project_Tamriel:Cyrodiil/",
     },
+    "shotn": {
+        "title": "Skyrim: Home of the Nords",
+        "list_page": "Project_Tamriel:Skyrim/Quests",
+        "prefix": "Project_Tamriel:Skyrim/",
+    },
 }
 
 HEADER_RE = re.compile(r"^(?P<giver>.+?)['’]s?\s+Quests\b[,\s]*(?P<place>.*)$")

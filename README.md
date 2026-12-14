@@ -1,7 +1,7 @@
 # Quest Journal
 
 Quest checklist (to do / done / skipped) for Morrowind mods, built from the quest lists on UESP:
-Tamriel Rebuilt and Project Cyrodiil.
+Tamriel Rebuilt, Project Cyrodiil and Skyrim: Home of the Nords.
 
 ## Run
 
